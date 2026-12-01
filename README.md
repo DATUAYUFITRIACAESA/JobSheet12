@@ -389,7 +389,7 @@ public class CafeVisitors06 {
     }
 }
 ```
-![Output](/cafevisitors.png)
+![Output](/calculate.png)
 
 #### Questions & Answers
 1. **Explain `String... visitorNames`, how many arguments can be passed, and what happens when calling `listVisitors()` with no arguments.**
@@ -908,7 +908,7 @@ public class LaundrySummaryDynamic {
     }
 }
 ```
-![Output](/LaundrySummaryDyna.png)
+![Output](/LaundrySummaryDynamic.png)
 
 ## 3: Conclusion
 
