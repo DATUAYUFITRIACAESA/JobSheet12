@@ -40,7 +40,7 @@ public class Cafe06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/cafe.png)
 
 #### Questions & Answers
 1. **Does a function without parameters always have to be of type `void`? Explain, then give one example of a parameterless function that returns a value in the context of the cafe program.**
@@ -107,7 +107,7 @@ public class Cafe06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/cafe2.png)
 
 #### Questions & Answers
 1. **What is the purpose of parameters in a function? Compare `Menu("Andi", true)` and `Menu("Budi", false)`.**
@@ -211,7 +211,7 @@ public class Cafe06 {
 ```java code
 import java.util.Scanner;
 
-public class CafeAttendanceNo {
+public class Cafe06 {
     public static void Menu(String customerName, boolean isMember) {
         System.out.println("Welcome, " + customerName + "!");
         if (isMember) {
@@ -251,7 +251,7 @@ public class CafeAttendanceNo {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/cafevisitors.png)
 
 #### Questions & Answers
 1. **State the return type and parameters of `calculateTotalPrice06`, compare it with `Menu()`, and explain when a function needs a return value.**
@@ -389,7 +389,7 @@ public class CafeVisitors06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/cafevisitors.png)
 
 #### Questions & Answers
 1. **Explain `String... visitorNames`, how many arguments can be passed, and what happens when calling `listVisitors()` with no arguments.**
@@ -447,7 +447,7 @@ public class CuboidCalculator06 {
             System.out.print("Enter the height: ");
             int height = input.nextInt();
 ```
-![Output](/cinema06.png)
+![Output](/Cuboidcalcu.png)
 
 #### Questions & Answers
 1. **Compare outputs for `length = 4`, `width = 3`, `height = 5` and trace execution order in the function version.**
@@ -544,7 +544,7 @@ public class CylinderCone06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/CylinderCone.png)
 
 ### Assignment 1B: Solid Geometry — Even Attendance Number (`CubePyramid06.java`)
 ```java
@@ -606,7 +606,7 @@ public class CubePyramid06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/CubePyramid.png)
 
 ---
 
@@ -681,7 +681,7 @@ public class WasteBankA06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/wastebank.png)
 
 ---
 
@@ -789,7 +789,7 @@ public class LaundrySummary06 {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/laundy.png)
 
 ### Assignment 3B: Dynamic Laundry Summary (`LaundrySummaryDynamic06.java`)
 ```java
@@ -908,7 +908,7 @@ public class LaundrySummaryDynamic {
     }
 }
 ```
-![Output](/cinema06.png)
+![Output](/LaundrySummaryDyna.png)
 
 ## 3: Conclusion
 
