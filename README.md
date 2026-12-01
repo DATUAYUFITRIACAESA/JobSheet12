@@ -398,3 +398,9 @@ public class CuboidCalculatorAttendanceNo {
             int width = input.nextInt();
             System.out.print("Enter the height: ");
             int height = input.nextInt();
+```
+
+
+## 3: Conclusion
+
+Completing Jobsheet 12 demonstrates how modularizing Java programs with static functions improves code structure, reusability, and maintainability compared to writing repetitive logic inline. Through the experiments and assignments, it is clear that parameterless functions are ideal for fixed tasks, whereas parameterized functions (`String`, `boolean`, `int`) enable dynamic, context-aware behavior while protecting caller variables through Java's pass-by-value mechanism. Furthermore, returning typed values (`int`, `double`, `int[]`, `double[]`) allows functions to pass computed results back to `main` for validation or further calculation, while `void` functions handle direct output actions cleanly. Finally, utilizing `varargs` (`...`) simplifies handling variable numbers of inputs, and composing reusable helper functions alongside one- and two-dimensional arrays makes complex workflows—such as menu ordering, geometric calculations, waste bank tracking, and laundry summaries—far more concise, readable, and easier to maintain.
